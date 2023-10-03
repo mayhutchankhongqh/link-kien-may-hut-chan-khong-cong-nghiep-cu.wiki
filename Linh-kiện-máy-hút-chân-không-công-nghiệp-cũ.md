@@ -12,7 +12,7 @@ Ngoài ra còn một số hình thức thanh lý cá nhân, riêng lẻ khác đ
 
 ## 2. Linh kiện máy hút chân không công nghiệp cũ nào có thể thay thế?
 
-Việc thay thế và sửa chữa chiếc máy hút chân không [https://inoxquanghuy.vn/may-hut-chan-khong-cong-nghiep](https://inoxquanghuy.vn/may-hut-chan-khong-cong-nghiep) của bạn sẽ trở nên đơn giản hơn nhiều khi biết chính xác cấu tạo và chức năng của những bộ phận cần thay. Một số linh kiện chính có thể thay thế bao gồm: 
+Việc thay thế và sửa chữa chiếc máy hút chân không công nghiệp [https://inoxquanghuy.vn/may-hut-chan-khong-cong-nghiep](https://inoxquanghuy.vn/may-hut-chan-khong-cong-nghiep) của bạn sẽ trở nên đơn giản hơn nhiều khi biết chính xác cấu tạo và chức năng của những bộ phận cần thay. Một số linh kiện chính có thể thay thế bao gồm: 
 
 ### 2.1 Băng cách nhiệt thanh hàn
 
